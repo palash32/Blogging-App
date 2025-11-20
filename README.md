@@ -113,8 +113,7 @@ Mini-Blogging-App/
 │   ├── db/              # Database setup and queries
 │   ├── middleware/      # Express middleware
 │   ├── agent/           # AI agent logic
-│   └── package.json
-├── ai-context/          # AI knowledge base and patterns
+│   └── package.json          # AI knowledge base and patterns
 └── README.md
 ```
 
